@@ -15,11 +15,15 @@ This is the companion site for the book. It hosts the reproducible code behind
 the book's figures and numerical results, together with datasets and guided labs
 as they are finalized.
 
-> **The book is under review with Springer.** With Springer's permission, the
-> [current pre-publication draft (v2_134_0)](https://github.com/machyman/hyman2026avoiding/blob/main/docs/hyman2026avoiding_v2_134_0.pdf)
-> is posted for comment, with the
+> **The book is under review with Springer.** The
+> [current pre-publication draft (v2_135_0)](https://github.com/machyman/hyman2026avoiding/blob/main/docs/hyman2026avoiding_v2_135_0.pdf)
+> is posted for review only, so that colleagues can comment on it and instructors can plan
+> courses, with the
 > [claim audit ledger as of v2_110_2](https://github.com/machyman/hyman2026avoiding/blob/main/docs/AUDIT_LEDGER_v2_110_2.md).
-> The published book will be available from Springer.
+> The draft is not the published book. The final, edited edition will be available from Springer;
+> when it is published, the draft will be replaced by a link to the book on Springer's website.
+> The draft is © 2026 James M. Hyman, Zhuolin Qu and Ling Xue, all rights reserved; it is not
+> covered by this repository's open licenses.
 
 ## What the book is about
 

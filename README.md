@@ -8,15 +8,16 @@ Interdisciplinary Applied Mathematics series — under review).
 **Rendered companion site:** <https://machyman.github.io/hyman2026avoiding> (its
 source is [`index.md`](index.md)).
 
-**Tracks book v2_134_0.** This line records the manuscript version this repository
+**Tracks book v2_135_0.** This line records the manuscript version this repository
 was last synchronised against, so drift between the book and the code is visible
 rather than silent. If it is many versions behind the current draft, the code here
 may not match the book's printed numbers.
 
-> **The book is under review with Springer.** With Springer's permission, the
-> current pre-publication draft, v2_134_0, is posted here for comment in [`docs/`](docs/),
-> together with the [claim audit ledger as of v2_110_2](docs/AUDIT_LEDGER_v2_110_2.md). The published book
-> will be available from Springer. See [`book/`](book/).
+> **The book is under review with Springer.** The current pre-publication draft, v2_135_0,
+> is posted in [`docs/`](docs/) for review only, together with the
+> [claim audit ledger as of v2_110_2](docs/AUDIT_LEDGER_v2_110_2.md). The draft is not the published book.
+> The final, edited edition will be available from Springer; when it is published, the draft will be
+> replaced by a link to the book on Springer's website. See [`book/`](book/).
 
 ## What's here
 
@@ -100,5 +101,6 @@ keep their own licences: the U.S. mpox series,
 [`data/us_mpox_2022_weekly_cdc.txt`](data/us_mpox_2022_weekly_cdc.txt), is copied
 unchanged from GrowthPredict and is distributed under the GNU General Public
 License v3.0 (GPL-3.0), not the MIT License; see [`data/`](data/). The book text and
-figures are © the authors and Springer. The draft in [`docs/`](docs/) is posted with
-Springer's permission and is not covered by the MIT License.
+figures are © 2026 James M. Hyman, Zhuolin Qu and Ling Xue, all rights reserved. The draft
+in [`docs/`](docs/) is posted for review only and is not covered by the MIT License or any
+other open license.

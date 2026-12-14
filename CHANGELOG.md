@@ -3,6 +3,16 @@
 Notable changes to this companion repository. This is a reader-facing log; it
 does not track the book manuscript.
 
+## [2026-12-14]
+
+### Changed
+- `docs/hyman2026avoiding_v2_135_0.pdf` (586 pages) replaces the v2_134_0 draft, which is removed. Every page now carries the notice "Prepublication draft for review only", and the title page says the book is to be published by Springer in 2027. Appendix B now says that `requirements.txt` lists the minimum versions of NumPy, SciPy, Matplotlib and SymPy. The text is otherwise unchanged.
+- Version stamp: tracks book v2_135_0 (previously v2_134_0), in `README.md`, `index.md`, `book/README.md`, `docs/README.md` and `CITATION.cff`.
+- The site, `README.md`, `book/README.md` and `docs/README.md` now say that the book draft is posted for review
+  only, that it is © 2026 the authors with all rights reserved and not covered by this repository's open licenses,
+  and that it will be replaced by a link to the book on Springer's website when the book is published.
+- The site footer gives the book's current title, *Foundations and Pitfalls in Epidemic Modeling*.
+
 ## [2026-11-23]
 
 ### Added
@@ -99,7 +109,7 @@ does not track the book manuscript.
 
 ### Added
 - `docs/`: the book's pre-publication draft, `docs/hyman2026avoiding_v2_96_11.pdf` (535 pages), posted for
-  comment with Springer's permission, and `docs/AUDIT_LEDGER_v2_96_11.md`, the claim audit ledger: each correction
+  comment, and `docs/AUDIT_LEDGER_v2_96_11.md`, the claim audit ledger: each correction
   to a printed claim, the check behind it, and the draft version in which it landed. Every file in `docs/` carries
   the draft version in its name, so feedback can name the version it read. A README describes them.
 - The five generators that were not here: `notebooks/ch04/ch4_alpha_vs_lambda.py`,
