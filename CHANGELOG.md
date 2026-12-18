@@ -3,6 +3,22 @@
 Notable changes to this companion repository. This is a reader-facing log; it
 does not track the book manuscript.
 
+## [2026-12-17]
+
+### Added
+- `notebooks/ch10/ch10_tornado_ranges.py`, the generator of the book's Figure 9.3 (range tornado plots for R0,
+  the endemic prevalence, the peak height and the peak day). It is byte-identical to the book's own copy.
+
+### Changed
+- `docs/hyman2026avoiding_v2_136_1.pdf` (590 pages) replaces the v2_135_0 draft (v2_136_1 also carries the corrections of an outside change review), which is removed. Chapter 9
+  adds a paragraph on choosing the quantity of interest, the sensitivity of the epidemic peak's height and
+  timing (Table 9.1), and range tornado plots built from plausible parameter ranges with their sources
+  (Table 9.3, Figure 9.3). The pitfall "Sensitivity Analysis Discipline" (Chapter 16) names the quantity of
+  interest as the first choice. Exercise 4 of Section 9.9 asks for two further quantities of interest.
+- `notebooks/ch10/README.md` lists the new script; `REPRODUCIBILITY.md` counts 26 generators and 39 figures.
+- Version stamp: tracks book v2_136_1 (previously v2_135_0), in `README.md`, `index.md`, `book/README.md`,
+  `docs/README.md` and `CITATION.cff`.
+
 ## [2026-12-14]
 
 ### Changed

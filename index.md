@@ -16,7 +16,7 @@ the book's figures and numerical results, together with datasets and guided labs
 as they are finalized.
 
 > **The book is under review with Springer.** The
-> [current pre-publication draft (v2_135_0)](https://github.com/machyman/hyman2026avoiding/blob/main/docs/hyman2026avoiding_v2_135_0.pdf)
+> [current pre-publication draft (v2_136_1)](https://github.com/machyman/hyman2026avoiding/blob/main/docs/hyman2026avoiding_v2_136_1.pdf)
 > is posted for review only, so that colleagues can comment on it and instructors can plan
 > courses, with the
 > [claim audit ledger as of v2_110_2](https://github.com/machyman/hyman2026avoiding/blob/main/docs/AUDIT_LEDGER_v2_110_2.md).

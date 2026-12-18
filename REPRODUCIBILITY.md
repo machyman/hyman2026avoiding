@@ -13,8 +13,8 @@ mkdir -p figs notebooks/figs
 python3 notebooks/ch07/ch7_figures.py
 ```
 
-As of book v2_134_0 the repository carries all 25 generators, and each is byte-identical to the book's own copy
-(checked by SHA-256 on 2026-11-23). Three of them, `ch11_same_R0`, `ch12_herd_boundary` and
+As of book v2_136_1 the repository carries all 26 generators, and each is byte-identical to the book's own copy
+(checked by SHA-256 on 2026-11-23; `ch10_tornado_ranges` on 2026-12-16). Three of them, `ch11_same_R0`, `ch12_herd_boundary` and
 `ch16_generation_interval`, save to `../figs/` beside their own folder, which here is `notebooks/figs/`. The two in
 `figs_src/` find the repository root from their own position: `ch9_benchmarks` reads `data/` and writes to `figs/`
 there, and both write their printed values beside themselves. The others write to `figs/` at the repository root.
@@ -79,7 +79,7 @@ genuine reproducibility test rather than a check that nobody has rerun anything.
 except `ch6_ngm_map`, `ch6_r0_paths`, `ch8_structural_identifiability`, `ch9_benchmarks`, `ch12_herd_boundary`,
 `ch16_generation_interval`, `ch17_figures` and `ch18_figures`.
 
-## Regenerate everything — all 25 generators, all 38 figures (book v2_134_0)
+## Regenerate everything — all 26 generators, all 39 figures (book v2_136_1)
 
 ```bash
 export SOURCE_DATE_EPOCH=1750000000
@@ -88,15 +88,15 @@ export PYTHONPATH=figs_src
 for g in ch3_exp_vs_linear_beta ch4_alpha_vs_lambda ch6_bifurcation ch6_invasion_burden \
          ch6_ngm_map ch6_phase_portrait ch6_r0_paths ch7_figures ch7_reporting_lag ch8_central_comparison \
          ch8_influenza_fit ch8_preprocessing ch8_structural_identifiability ch8_weighting ch9_benchmarks \
-         ch9_figures ch10_figures ch10_index_divergence ch10_sobol_panel ch11_multistage_ic ch11_same_R0 \
+         ch9_figures ch10_figures ch10_tornado_ranges ch10_index_divergence ch10_sobol_panel ch11_multistage_ic ch11_same_R0 \
          ch12_herd_boundary ch16_generation_interval ch17_figures ch18_figures; do
   python3 "figs_src/$g.py"
 done
 ```
 
 Run from the directory containing `figs/`; the generators write relative paths. Output counts, which
-sum to 38: `ch9_figures` writes 6, `ch7_figures` 4, `ch8_preprocessing` 3, `ch9_benchmarks` 3, `ch10_figures` 3,
-`ch8_structural_identifiability` none (it writes its values file only), and the remaining nineteen write one each.
+sum to 39: `ch9_figures` writes 6, `ch7_figures` 4, `ch8_preprocessing` 3, `ch9_benchmarks` 3, `ch10_figures` 3,
+`ch8_structural_identifiability` none (it writes its values file only), and the remaining twenty write one each.
 
 The other file in `figs_src/`, `sir_i_model.py`, is the shared model. In this repository the five
 `notebooks/ch08/probes/ch8_route_b_*.py` scripts are diagnostics that print results and write nothing.

@@ -8,12 +8,12 @@ Interdisciplinary Applied Mathematics series — under review).
 **Rendered companion site:** <https://machyman.github.io/hyman2026avoiding> (its
 source is [`index.md`](index.md)).
 
-**Tracks book v2_135_0.** This line records the manuscript version this repository
+**Tracks book v2_136_1.** This line records the manuscript version this repository
 was last synchronised against, so drift between the book and the code is visible
 rather than silent. If it is many versions behind the current draft, the code here
 may not match the book's printed numbers.
 
-> **The book is under review with Springer.** The current pre-publication draft, v2_135_0,
+> **The book is under review with Springer.** The current pre-publication draft, v2_136_1,
 > is posted in [`docs/`](docs/) for review only, together with the
 > [claim audit ledger as of v2_110_2](docs/AUDIT_LEDGER_v2_110_2.md). The draft is not the published book.
 > The final, edited edition will be available from Springer; when it is published, the draft will be
